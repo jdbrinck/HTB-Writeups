@@ -11,12 +11,13 @@ Walkthroughs and notes from my work on [Hack The Box](https://www.hackthebox.com
 ### Academy
 | Module / Assessment | Topic | Writeup |
 |---|---|---|
-| SSRF — Final Assessment | SSRF -> SSTI -> RCE (Twig) | [TruckAPI](academy/ssrf-final-assessment.md) |
-| File Upload Attacks — Skills Assessment | Upload filter bypass -> XXE -> RCE | [File Upload Chain](academy/file-upload-skills-assessment.md) |
-| Command Injections — Skills Assessment | Filter-bypass OS command injection | [Command Injection](academy/command-injection-skills-assessment.md) |
-| Cross-Site Scripting (XSS) — Skills Assessment | Blind XSS -> admin cookie theft | [Blind XSS](academy/xss-skills-assessment.md) |
-| Login Brute Forcing — Skills Assessment | Basic-auth -> SSH -> pivot -> FTP (Hydra) | [Brute Force Chain](academy/brute-force-skills-assessment.md) |
-| Broken Authentication — Skills Assessment | User enum -> password brute force -> 2FA bypass | [Broken Auth](academy/broken-authentication-skills-assessment.md) |
+| SSRF — Final Assessment | SSRF -> SSTI -> RCE (Twig) | [TruckAPI](academy/ssrf-final.md) |
+| File Upload Attacks — Skills Assessment | Upload filter bypass -> XXE -> RCE | [File Upload Chain](academy/file-upload.md) |
+| Command Injections — Skills Assessment | Filter-bypass OS command injection | [Command Injection](academy/command-injection.md) |
+| Cross-Site Scripting (XSS) — Skills Assessment | Blind XSS -> admin cookie theft | [Blind XSS](academy/xss-skills.md) |
+| Login Brute Forcing — Skills Assessment | Basic-auth -> SSH -> pivot -> FTP (Hydra) | [Brute Force Chain](academy/brute-force.md) |
+| Broken Authentication — Skills Assessment | User enum -> password brute force -> 2FA bypass | [Broken Auth](academy/broken-authentication.md) |
+| Web Attacks — Skills Assessment | IDOR -> verb tampering -> XXE (full chain) | [Web Attacks Chain](academy/web-attacks.md) |
 
 ### Machines
 | Box | Difficulty | OS | Writeup |
@@ -29,8 +30,8 @@ Walkthroughs and notes from my work on [Hack The Box](https://www.hackthebox.com
 | _(challenge writeups go here)_ | | |
 
 ## Skills demonstrated
-- **Web** — SSRF, SSTI, template-engine RCE, file-upload bypass, XXE, command injection, XSS (blind / session hijacking)
-- **Access** — credential brute forcing (Hydra/ffuf), username enumeration, SSH/FTP, loopback pivoting, 2FA bypass via response manipulation
+- **Web** — SSRF, SSTI, template-engine RCE, file-upload bypass, XXE, command injection, XSS (blind / session hijacking), HTTP verb tampering, IDOR, access-control chaining
+- **Access** — credential brute forcing (Hydra/ffuf), username enumeration, SSH/FTP, loopback pivoting, 2FA bypass, predictable-token account takeover
 - _(add as you go: AD, privesc, reversing, crypto, ...)_
 
 ## Scope
