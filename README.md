@@ -11,13 +11,15 @@ Walkthroughs and notes from my work on [Hack The Box](https://www.hackthebox.com
 ### Academy
 | Module / Assessment | Topic | Writeup |
 |---|---|---|
-| SSRF — Final Assessment | SSRF -> SSTI -> RCE (Twig) | [TruckAPI](academy/ssrf-final.md) |
-| File Upload Attacks — Skills Assessment | Upload filter bypass -> XXE -> RCE | [File Upload Chain](academy/file-upload.md) |
-| Command Injections — Skills Assessment | Filter-bypass OS command injection | [Command Injection](academy/command-injection.md) |
-| Cross-Site Scripting (XSS) — Skills Assessment | Blind XSS -> admin cookie theft | [Blind XSS](academy/xss-skills.md) |
-| Login Brute Forcing — Skills Assessment | Basic-auth -> SSH -> pivot -> FTP (Hydra) | [Brute Force Chain](academy/brute-force.md) |
-| Broken Authentication — Skills Assessment | User enum -> password brute force -> 2FA bypass | [Broken Auth](academy/broken-authentication.md) |
-| Web Attacks — Skills Assessment | IDOR -> verb tampering -> XXE (full chain) | [Web Attacks Chain](academy/web-attacks.md) |
+| SSRF — Final Assessment | SSRF -> SSTI -> RCE (Twig) | [TruckAPI](https://github.com/jdbrinck/HTB-Writeups/blob/main/htb-writeups/academy/ssrf-final.md) |
+| File Upload Attacks — Skills Assessment | Upload filter bypass -> XXE -> RCE | [File Upload Chain](https://github.com/jdbrinck/HTB-Writeups/blob/main/htb-writeups/academy/file-upload.md) |
+| Command Injections — Skills Assessment | Filter-bypass OS command injection | [Command Injection](https://github.com/jdbrinck/HTB-Writeups/blob/main/htb-writeups/academy/command-injection.md) |
+| Cross-Site Scripting (XSS) — Skills Assessment | Blind XSS -> admin cookie theft | [Blind XSS](https://github.com/jdbrinck/HTB-Writeups/blob/main/htb-writeups/academy/xss-skills.md) |
+| Login Brute Forcing — Skills Assessment | Basic-auth -> SSH -> pivot -> FTP (Hydra) | [Brute Force Chain](https://github.com/jdbrinck/HTB-Writeups/blob/main/htb-writeups/academy/brute-force.md) |
+| Broken Authentication — Skills Assessment | User enum -> password brute force -> 2FA bypass | [Broken Auth](https://github.com/jdbrinck/HTB-Writeups/blob/main/htb-writeups/academy/broken-authentication.md) |
+| Web Attacks — Skills Assessment | IDOR -> verb tampering -> XXE (full chain) | [Web Attacks Chain](https://github.com/jdbrinck/HTB-Writeups/blob/main/htb-writeups/academy/web-attacks.md) |
+| File Inclusion — Skills Assessment | LFI filter bypass -> upload -> include() RCE | [File Inclusion Chain](https://github.com/jdbrinck/HTB-Writeups/blob/main/htb-writeups/academy/file-inclusion.md) |
+| GraphQL — Skills Assessment | API-key leak -> gated query -> UNION SQLi | [GraphQL Chain](https://github.com/jdbrinck/HTB-Writeups/blob/main/htb-writeups/academy/graphql_attacks.md) |
 
 ### Machines
 | Box | Difficulty | OS | Writeup |
@@ -30,7 +32,7 @@ Walkthroughs and notes from my work on [Hack The Box](https://www.hackthebox.com
 | _(challenge writeups go here)_ | | |
 
 ## Skills demonstrated
-- **Web** — SSRF, SSTI, template-engine RCE, file-upload bypass, XXE, command injection, XSS (blind / session hijacking), HTTP verb tampering, IDOR, access-control chaining
+- **Web** — SSRF, SSTI, template-engine RCE, file-upload bypass, XXE, command injection, XSS (blind / session hijacking), HTTP verb tampering, IDOR, LFI / directory traversal, GraphQL (introspection / SQLi), access-control chaining
 - **Access** — credential brute forcing (Hydra/ffuf), username enumeration, SSH/FTP, loopback pivoting, 2FA bypass, predictable-token account takeover
 - _(add as you go: AD, privesc, reversing, crypto, ...)_
 
